@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "3dsmax-corona-mcp"
+version = "0.1.0"
+description = "Model Context Protocol (MCP) server for controlling Autodesk 3ds Max, Corona Renderer, and V-Ray via Claude."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+    { name = "Hasan Ali" }
+]
+dependencies = [
+    "mcp[cli]>=1.2.0",
+    "pydantic>=2.9.0"
+]
+
+[project.scripts]
+3dsmax-corona-mcp = "server:mcp.run"
